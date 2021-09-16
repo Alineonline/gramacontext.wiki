@@ -1,3 +1,3 @@
 Welcome to the gramacontext wiki!
 
-[Ensino de gramática nas escolas](https://github.com/Alineonline/gramacontext/blob/main/Ensino%20de%20Gram%C3%A1tica%20nas%20Escolas%20-%20Brasil%20Escola.html)
+[Arquivos selecionados para leitura](https://github.com/Alineonline/gramacontext/wiki/Arquivos-selecionados-para-a-leitura)
